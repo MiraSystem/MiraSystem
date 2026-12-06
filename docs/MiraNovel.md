@@ -6,7 +6,7 @@
 
 Eine Desktop-Schreibanwendung von **Kemal Akçocuk** für die Planung, Organisation und Ausarbeitung von Romanen.
 
-**Projektvorstellung · In Entwicklung · Erste Testnutzer**
+**Projektvorstellung · In aktiver Entwicklung**
 
 [English](#english) · [Entwicklerprofil](https://github.com/OlgunBeyaz)
 
@@ -28,7 +28,7 @@ Ein Roman besteht aus mehr als Text. Figuren, Schauplätze, Szenen und zeitliche
 | **Timeline** | Den zeitlichen Ablauf einer Geschichte im Blick behalten. |
 | **Dashboard** | Projektinformationen und Statistiken überblicken. |
 
-MiraNovel wird aktiv weiterentwickelt. Funktionsumfang und Bedienung können sich während der Testphase ändern.
+MiraNovel wird aktiv weiterentwickelt. Den aktuellen Funktionsumfang findest du im Projekt-Repository.
 
 ## Entwicklungsrichtung
 
@@ -42,13 +42,11 @@ Die folgenden Bereiche werden entwickelt oder erprobt. Sie sind keine Zusage fü
 
 ## Technische Grundlage
 
-MiraNovel verwendet **Rust**, **Tauri** und eine **Svelte-Oberfläche**. Die Entwicklung richtet sich auf Desktop-Systeme unter Windows, Linux und macOS.
+MiraNovel verwendet **Rust**, **Tauri 2**, **React** und **TypeScript**. Die Entwicklung richtet sich auf Desktop-Systeme unter Windows, Linux und macOS.
 
 ## Über dieses Repository
 
-Dieses Repository dient der öffentlichen Vorstellung von MiraNovel. Es enthält Projektinformationen und Dokumentation. Der Quellcode der Anwendung wird hier nicht bereitgestellt.
-
-Ein öffentlicher Download wird hier derzeit nicht angeboten.
+Der Quellcode, die Build-Anleitung und die Lizenzbedingungen stehen im [MiraNovel-Repository](https://github.com/OlgunBeyaz/MiraNovel).
 
 ---
 
@@ -58,11 +56,11 @@ Ein öffentlicher Download wird hier derzeit nicht angeboten.
 
 It brings manuscript editing, chapter and scene organization, character and location information, a corkboard, an outline, a timeline and project statistics into one workspace.
 
-The application is in active development and is being tried by initial testers. Work also explores scene context, relationship views and **Dilek**, a dictionary component with a Turkish offline dictionary prototype.
+The application is in active development. Work also explores scene context, relationship views and **Dilek**, a dictionary component with a Turkish offline dictionary prototype.
 
-The technical foundation is Rust, Tauri and Svelte. Desktop development targets Windows, Linux and macOS, with German, English and Turkish as the focus languages.
+MiraNovel is built with Rust, Tauri 2, React and TypeScript. Desktop development targets Windows, Linux and macOS, with German, English and Turkish as the focus languages.
 
-This is an **information and documentation repository**. Application source code and public downloads are not provided here.
+See the [MiraNovel repository](https://github.com/OlgunBeyaz/MiraNovel) for source code, build instructions and license terms.
 
 ---
 
