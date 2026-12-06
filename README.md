@@ -12,25 +12,25 @@
 
 ## Hello, I'm Kemal.
 
-I build desktop applications for writing, file management and everyday work. My focus is on responsive software, clear interfaces and tools that make complex tasks easier to handle.
-
-**Mira Software** brings these projects together: practical utilities alongside applications for creative work.
+I build desktop apps for writing, file management and everyday work. Under **Mira Software**, I develop MiraNovel, MiraCommander and utilities for working with text, files and hardware.
 
 ## In focus · MiraNovel
 
-**A workspace for stories, characters and the worlds they inhabit.**
+**A local-first writing workspace for novels and long manuscripts.**
 
-MiraNovel brings manuscript editing, scene organization, character and location information, a corkboard, an outline and a timeline into a desktop writing environment.
+Plan chapters and scenes, track characters and locations, compare drafts with snapshots, and export your manuscript for print or e-book workflows.
 
-Built with **Rust, Tauri and Svelte**. Currently in active development with initial testers.
+Built with **Rust, Tauri 2, React and TypeScript**.
 
-[**Read the project introduction →**](./docs/MiraNovel.md)
+[**View the source and build instructions**](https://github.com/OlgunBeyaz/MiraNovel) · [**Read the project introduction**](./docs/MiraNovel.md)
 
 ## Explore my work
 
 | Project | Purpose | Built with |
 | :--- | :--- | :--- |
 | [**MiraCommander**](https://github.com/OlgunBeyaz/MiraCommander) | A classic dual-pane file manager with keyboard navigation, previews, archive tools and file search. | Rust · Tauri 2 · TypeScript |
+| [**MiraProgrammer**](https://github.com/OlgunBeyaz/MiraProgrammer) | Programs SPI flash and EEPROM chips with CH341A and flashrom. | Rust · Tauri · Svelte |
+| [**MiraNovel Dictionaries**](https://github.com/OlgunBeyaz/MiraNovel-Dictionaries) | Catalog and package format for offline spelling and word lookup. | JSON · PowerShell |
 | [**mdedit**](https://github.com/OlgunBeyaz/mdedit) | A Markdown editor with live preview, syntax highlighting and a split editing view. | C++17 · Qt 6 |
 | [**Mira-Dll**](https://github.com/OlgunBeyaz/dll-export) | A Windows utility for inspecting DLL/PE exports, filtering symbols and exporting CSV reports. | Python |
 | [**Homebrew App Store**](https://github.com/OlgunBeyaz/Homebrew-App-Store) | A desktop interface for browsing, installing and removing Homebrew Cask applications on macOS. | JavaScript · Electron |
@@ -39,7 +39,7 @@ Built with **Rust, Tauri and Svelte**. Currently in active development with init
 
 **Native foundations.** Rust and C++ for desktop software and system integration.
 
-**Clear interfaces.** Tauri, Svelte, TypeScript and Qt for focused working environments.
+**Clear interfaces.** Tauri, React, Svelte, TypeScript and Qt for focused working environments.
 
 **Useful tools.** Python and JavaScript for utilities and supporting workflows.
 
