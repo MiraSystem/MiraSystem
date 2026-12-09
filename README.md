@@ -29,7 +29,7 @@ Built with **Rust, Tauri 2, React and TypeScript**.
 | Project | Purpose | Built with |
 | :--- | :--- | :--- |
 | [**MiraNovel**](https://github.com/MiraSystem/MiraNovel) | A local-first writing workspace for novels and long manuscripts. | Rust · Tauri 2 · React · TypeScript |
-| [**MiraWrite**](https://github.com/MiraSystem/MiraWrite) | An offline-capable novel-writing web app with binder, editor, corkboard, outline and Word export. [Open app](https://mirasystem.github.io/MiraWrite/) | Web app / PWA |
+| [**MiraWrite**](https://github.com/MiraSystem/MiraWrite) | An offline-capable novel-writing web app exclusively for iOS and iPadOS, with binder, editor, corkboard, outline and Word export. [Open app](https://mirasystem.github.io/MiraWrite/) | iOS · iPadOS · PWA |
 | [**MiraSmart**](https://github.com/MiraSystem/MiraSmart) | Portable SMART disk health, diagnostics and performance benchmarks for Windows and Linux. [Downloads](https://github.com/MiraSystem/MiraSmart/releases) | Closed-source distribution |
 | [**MiraCommander**](https://github.com/MiraSystem/MiraCommander) | A classic dual-pane file manager with keyboard navigation, previews, archive tools and file search. | Rust · Tauri 2 · TypeScript |
 | [**MiraProgrammer**](https://github.com/MiraSystem/MiraProgrammer) | Programs SPI flash and EEPROM chips with CH341A and flashrom. | Rust · Tauri · Svelte |
