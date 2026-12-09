@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OlgunBeyaz?tab=repositories"><strong>Explore my projects</strong></a>
+  <a href="https://github.com/MiraSystem?tab=repositories"><strong>Explore my projects</strong></a>
   &nbsp; · &nbsp;
   <a href="./docs/MiraNovel.md"><strong>Discover MiraNovel</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/OlgunBeyaz/MiraCommander"><strong>MiraCommander</strong></a>
+  <a href="https://github.com/MiraSystem/MiraCommander"><strong>MiraCommander</strong></a>
 </p>
 
 ## Hello, I'm Kemal.
@@ -22,22 +22,22 @@ Plan chapters and scenes, track characters and locations, compare drafts with sn
 
 Built with **Rust, Tauri 2, React and TypeScript**.
 
-[**View the source and build instructions**](https://github.com/OlgunBeyaz/MiraNovel) · [**Read the project introduction**](./docs/MiraNovel.md)
+[**View the source and build instructions**](https://github.com/MiraSystem/MiraNovel) · [**Read the project introduction**](./docs/MiraNovel.md)
 
 ## Explore my work
 
 | Project | Purpose | Built with |
 | :--- | :--- | :--- |
-| [**MiraNovel**](https://github.com/OlgunBeyaz/MiraNovel) | A local-first writing workspace for novels and long manuscripts. | Rust · Tauri 2 · React · TypeScript |
-| [**MiraWrite**](https://github.com/OlgunBeyaz/MiraWrite) | An offline-capable novel-writing web app with binder, editor, corkboard, outline and Word export. [Open app](https://olgunbeyaz.github.io/MiraWrite/) | Web app / PWA |
-| [**MiraSmart**](https://github.com/OlgunBeyaz/MiraSmart) | Portable SMART disk health, diagnostics and performance benchmarks for Windows and Linux. [Downloads](https://github.com/OlgunBeyaz/MiraSmart/releases) | Closed-source distribution |
-| [**MiraCommander**](https://github.com/OlgunBeyaz/MiraCommander) | A classic dual-pane file manager with keyboard navigation, previews, archive tools and file search. | Rust · Tauri 2 · TypeScript |
-| [**MiraProgrammer**](https://github.com/OlgunBeyaz/MiraProgrammer) | Programs SPI flash and EEPROM chips with CH341A and flashrom. | Rust · Tauri · Svelte |
-| [**MiraNovel Dictionaries**](https://github.com/OlgunBeyaz/MiraNovel-Dictionaries) | Catalog and package format for offline spelling and word lookup. | JSON · PowerShell |
-| [**mdedit**](https://github.com/OlgunBeyaz/mdedit) | A Markdown editor with live preview, syntax highlighting and a split editing view. | C++17 · Qt 6 |
-| [**Mira-Dll**](https://github.com/OlgunBeyaz/dll-export) | A Windows utility for inspecting DLL/PE exports, filtering symbols and exporting CSV reports. | Python |
-| [**Homebrew App Store**](https://github.com/OlgunBeyaz/Homebrew-App-Store) | A desktop interface for browsing, installing and removing Homebrew Cask applications on macOS. | JavaScript · Electron |
-| [**OlgunBeyaz**](https://github.com/OlgunBeyaz/OlgunBeyaz) | GitHub profile, project overview and presentation. | Markdown · SVG |
+| [**MiraNovel**](https://github.com/MiraSystem/MiraNovel) | A local-first writing workspace for novels and long manuscripts. | Rust · Tauri 2 · React · TypeScript |
+| [**MiraWrite**](https://github.com/MiraSystem/MiraWrite) | An offline-capable novel-writing web app with binder, editor, corkboard, outline and Word export. [Open app](https://mirasystem.github.io/MiraWrite/) | Web app / PWA |
+| [**MiraSmart**](https://github.com/MiraSystem/MiraSmart) | Portable SMART disk health, diagnostics and performance benchmarks for Windows and Linux. [Downloads](https://github.com/MiraSystem/MiraSmart/releases) | Closed-source distribution |
+| [**MiraCommander**](https://github.com/MiraSystem/MiraCommander) | A classic dual-pane file manager with keyboard navigation, previews, archive tools and file search. | Rust · Tauri 2 · TypeScript |
+| [**MiraProgrammer**](https://github.com/MiraSystem/MiraProgrammer) | Programs SPI flash and EEPROM chips with CH341A and flashrom. | Rust · Tauri · Svelte |
+| [**MiraNovel Dictionaries**](https://github.com/MiraSystem/MiraNovel-Dictionaries) | Catalog and package format for offline spelling and word lookup. | JSON · PowerShell |
+| [**mdedit**](https://github.com/MiraSystem/mdedit) | A Markdown editor with live preview, syntax highlighting and a split editing view. | C++17 · Qt 6 |
+| [**Mira-Dll**](https://github.com/MiraSystem/dll-export) | A Windows utility for inspecting DLL/PE exports, filtering symbols and exporting CSV reports. | Python |
+| [**Homebrew App Store**](https://github.com/MiraSystem/Homebrew-App-Store) | A desktop interface for browsing, installing and removing Homebrew Cask applications on macOS. | JavaScript · Electron |
+| [**MiraSystem**](https://github.com/MiraSystem/MiraSystem) | GitHub profile, project overview and presentation. | Markdown · SVG |
 
 ## How I build
 
@@ -58,7 +58,7 @@ Built with **Rust, Tauri 2, React and TypeScript**.
 <p align="center">
   <strong>Have a suggestion or found a problem?</strong><br>
   Open an issue in the relevant public project.<br><br>
-  <a href="https://github.com/OlgunBeyaz?tab=repositories">Browse repositories</a>
+  <a href="https://github.com/MiraSystem?tab=repositories">Browse repositories</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/OlgunBeyaz/MiraCommander/issues">MiraCommander feedback</a>
+  <a href="https://github.com/MiraSystem/MiraCommander/issues">MiraCommander feedback</a>
 </p>
