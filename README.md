@@ -12,7 +12,7 @@
 
 ## Hello, I'm Kemal.
 
-I build desktop and web apps for writing, file management, hardware diagnostics and everyday work. Under **Mira Software**, I develop MiraNovel, MiraWrite, MiraCommander, MiraSmart and utilities for working with text, files and hardware.
+I build desktop and web apps for writing, file management, hardware diagnostics and everyday work. Under **MiraSystem**, I develop MiraNovel, MiraWrite, MiraCommander, MiraSmart and utilities for working with text, files and hardware.
 
 ## In focus · MiraNovel
 
