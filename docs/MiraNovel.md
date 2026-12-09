@@ -8,7 +8,7 @@ Eine Desktop-Schreibanwendung von **Kemal Akçocuk** für die Planung, Organisat
 
 **Projektvorstellung · In aktiver Entwicklung**
 
-[English](#english) · [Entwicklerprofil](https://github.com/OlgunBeyaz)
+[English](#english) · [Entwicklerprofil](https://github.com/MiraSystem)
 
 </div>
 
@@ -46,7 +46,7 @@ MiraNovel verwendet **Rust**, **Tauri 2**, **React** und **TypeScript**. Die Ent
 
 ## Über dieses Repository
 
-Der Quellcode, die Build-Anleitung und die Lizenzbedingungen stehen im [MiraNovel-Repository](https://github.com/OlgunBeyaz/MiraNovel).
+Der Quellcode, die Build-Anleitung und die Lizenzbedingungen stehen im [MiraNovel-Repository](https://github.com/MiraSystem/MiraNovel).
 
 ---
 
@@ -60,8 +60,8 @@ The application is in active development. Work also explores scene context, rela
 
 MiraNovel is built with Rust, Tauri 2, React and TypeScript. Desktop development targets Windows, Linux and macOS, with German, English and Turkish as the focus languages.
 
-See the [MiraNovel repository](https://github.com/OlgunBeyaz/MiraNovel) for source code, build instructions and license terms.
+See the [MiraNovel repository](https://github.com/MiraSystem/MiraNovel) for source code, build instructions and license terms.
 
 ---
 
-**MiraNovel · Ein Projekt von [Kemal Akçocuk](https://github.com/OlgunBeyaz)**
+**MiraNovel · Ein Projekt von [Kemal Akçocuk](https://github.com/MiraSystem)**
